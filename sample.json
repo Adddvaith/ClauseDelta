@@ -1,0 +1,12 @@
+{
+  "old": [
+    "Payment is due in 30 days.",
+    "Supplier must retain logs for 12 months.",
+    "Travel is reimbursed."
+  ],
+  "new": [
+    "Supplier must retain logs for 24 months.",
+    "Payment is due in 30 days.",
+    "Provide quarterly training."
+  ]
+}

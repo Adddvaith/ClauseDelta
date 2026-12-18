@@ -1,0 +1,15 @@
+{
+  "changed": [
+    {
+      "before": "Supplier must retain logs for 12 months.",
+      "after": "Supplier must retain logs for 24 months.",
+      "numbers_changed": true
+    }
+  ],
+  "removed": [
+    "Travel is reimbursed."
+  ],
+  "added": [
+    "Provide quarterly training."
+  ]
+}
